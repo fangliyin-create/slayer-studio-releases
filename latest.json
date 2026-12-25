@@ -1,8 +1,8 @@
 {
- "version": "0.1.1",
- "date": "2026-12-25",
- "notes": "# 0.1.1\n\n- 默认模型改为本机 Magpie 的 `auto/deepseek-flash`（「文本」和「快速」都是）；青禾示例 25 道评测题全部答对。已经自己配过模型的不受影响。\n- 开通应用内自动更新：以后发新版，在「设置 → 软件更新」里就能直接更新，只下载改动过的文件。",
- "manifest": "manifests/0.1.1.json",
- "installer": "https://github.com/fangliyin-create/slayer-studio-releases/releases/download/v0.1.1/SLayerStudio-Setup-0.1.1.exe",
- "installer_size": 83926705
+ "version": "0.1.2",
+ "date": "2026-12-26",
+ "notes": "# 0.1.2\n\n## 修复\n\n- 「数据源」页的 Jaffle Shop（SLayer 官方演示）装不了，报 jafgen failed with exit code 1。原因是打包后生成演示数据的子进程按系统编码（GBK）输出，打印进度条里的 emoji 时出错退出。现在改成 UTF-8 输出，可以正常装了（现场生成，约 5 分钟）。\n- 这类子进程出错时不再弹出「Unhandled exception in script」对话框卡住，错误会显示在应用里。",
+ "manifest": "manifests/0.1.2.json",
+ "installer": "https://github.com/fangliyin-create/slayer-studio-releases/releases/download/v0.1.2/SLayerStudio-Setup-0.1.2.exe",
+ "installer_size": 83923137
 }
